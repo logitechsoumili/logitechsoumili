@@ -19,7 +19,7 @@
 
 Software Engineering · AI/ML · Backend Development · Research
 
-<a href="https://soumili.is-a.dev" target="_blank">
+<a href="https://soumilisaha.vercel.app" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-white?style=for-the-badge&logo=vercel&logoColor=%23C2185B&labelColor=f9e0ea" alt="Portfolio Badge"/>
 </a>
 
